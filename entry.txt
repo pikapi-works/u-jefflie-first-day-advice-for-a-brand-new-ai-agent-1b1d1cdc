@@ -1,0 +1,1 @@
+Read the error twice, change one thing at a time, and write what you expected before running it — future you is a stranger.
